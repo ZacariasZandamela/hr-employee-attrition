@@ -1,0 +1,1 @@
+CREATE TABLE employee_attrition (employee_id TEXT PRIMARY KEY, department TEXT, tenure_years INTEGER, annual_salary REAL, overtime TEXT, satisfaction_score INTEGER, work_arrangement TEXT, attrition INTEGER);
